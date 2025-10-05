@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Member Details - TeamHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="member-detail.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>TeamHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#team">Team</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="member-detail-main">
+        <!-- Back Button -->
+        <div class="back-button-container">
+            <button onclick="goBack()" class="back-button">
+                ← Back to Team
+            </button>
+        </div>
+
+        <!-- Member Hero Section -->
+        <section class="member-hero">
+            <div class="container">
+                <div class="member-hero-content">
+                    <div class="member-hero-photo">
+                        <img id="memberPhoto" src="" alt="" class="hero-photo">
+                        <div class="photo-frame"></div>
+                    </div>
+                    <div class="member-hero-info">
+                        <h1 id="memberName" class="member-hero-name"></h1>
+                        <p id="memberRole" class="member-hero-role"></p>
+                        <p id="memberBio" class="member-hero-bio"></p>
+                        <div class="member-contact">
+                            <a id="memberEmail" href="" class="contact-link">
+                                📧 <span>Email</span>
+                            </a>
+                            <a id="memberLinkedIn" href="" target="_blank" class="contact-link">
+                                💼 <span>LinkedIn</span>
+                            </a>
+                            <a id="memberGitHub" href="" target="_blank" class="contact-link">
+                                💻 <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Member Details Section -->
+        <section class="member-details">
+            <div class="container">
+                <div class="details-grid">
+                    <!-- Basic Info -->
+                    <div class="detail-card">
+                        <h3 class="card-title">
+                            ℹ️ Basic Information
+                        </h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Experience</span>
+                                <span id="memberExperience" class="info-value"></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Location</span>
+                                <span id="memberLocation" class="info-value"></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Education</span>
+                                <span id="memberEducation" class="info-value"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="detail-card">
+                        <h3 class="card-title">
+                            💻 Skills & Technologies
+                        </h3>
+                        <div id="memberSkills" class="skills-container">
+                            <!-- Skills will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="detail-card full-width">
+                        <h3 class="card-title">
+                            🚀 Key Projects
+                        </h3>
+                        <div id="memberProjects" class="projects-container">
+                            <!-- Projects will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="detail-card full-width">
+                        <h3 class="card-title">
+                            🏆 Achievements & Certifications
+                        </h3>
+                        <div id="memberAchievements" class="achievements-container">
+                            <!-- Achievements will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-card">
+                    <h3>Get in Touch</h3>
+                    <p>Interested in collaborating or have questions about our work?</p>
+                    <div class="contact-actions">
+                        <a id="contactEmail" href="" class="contact-btn primary">
+                            📧 Send Email
+                        </a>
+                        <a id="contactLinkedIn" href="" target="_blank" class="contact-btn secondary">
+                            💼 Connect on LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TeamHub. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">💼</a>
+                <a href="#">🐦</a>
+                <a href="#">💻</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="member-detail.js"></script>
+</body>
+</html>
